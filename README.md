@@ -13,6 +13,7 @@ Not a port — a reimagining of the same philosophy within Cursor's architecture
 | **comment-checker** | Bans AI-generated slop comments. Only "why" comments allowed. |
 | **discipline-loop** | Execute → review → reject → fix loop for complex tasks. Auto-activates on 4+ todos or when you say "ultrawork". Subsumes code review. |
 | **todo-enforcer** | Agent cannot stop while todos remain. No fake sign-offs. |
+| **self-improving-agent** | Extracts patterns from each conversation and updates episodic/semantic memory. Evolves skills over time. |
 
 ### Skills (`~/.cursor/skills/`)
 
@@ -51,7 +52,7 @@ Restart Cursor after installing.
 
 **Circuit breaker.** Same issue fails 3 rounds of fix → auto-escalate to REJECT, report to user. No infinite loops.
 
-**No overlap.** Each rule owns exactly one responsibility. `comment-checker` = code quality. `discipline-loop` = review workflow. `todo-enforcer` = task completion.
+**No overlap.** Each rule owns exactly one responsibility. `comment-checker` = code quality. `discipline-loop` = review workflow. `todo-enforcer` = task completion. `self-improving-agent` = learning from experience.
 
 ## Uninstall
 
@@ -60,6 +61,7 @@ Restart Cursor after installing.
 rm ~/.cursor/rules/comment-checker.md
 rm ~/.cursor/rules/discipline-loop.md
 rm ~/.cursor/rules/todo-enforcer.md
+rm ~/.cursor/rules/self-improving-agent.md
 
 # Skills
 rm -rf ~/.cursor/skills/discipline-loop
