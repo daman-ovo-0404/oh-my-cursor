@@ -82,4 +82,4 @@ What *can* be replicated: the discipline of review-before-ship, the refusal to s
 
 ## License
 
-MIT
+This project's own work uses [MITNC-1.0](LICENSE). Previously distributed MIT copies remain under their original license. Third-party works retain their own licenses.
